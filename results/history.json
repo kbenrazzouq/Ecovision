@@ -1,0 +1,33 @@
+[
+ {
+  "date": "2026-12-01 19:33",
+  "source": "Direct 19:33",
+  "type": "Direct",
+  "environment": "Urbain",
+  "location": "",
+  "total": 4,
+  "plastic": 4,
+  "plastic_ratio": 100.0,
+  "average_confidence": 78.66778391844151,
+  "level": "Modérée",
+  "classes": {
+   "Plastic": 4
+  }
+ },
+ {
+  "date": "2026-12-01 19:46",
+  "source": "dechet.jpeg",
+  "type": "Image",
+  "environment": "Urbain",
+  "location": "",
+  "total": 3,
+  "plastic": 1,
+  "plastic_ratio": 33.33333333333333,
+  "average_confidence": 70.66333333333333,
+  "level": "Faible",
+  "classes": {
+   "Metal": 2,
+   "Plastic": 1
+  }
+ }
+]
